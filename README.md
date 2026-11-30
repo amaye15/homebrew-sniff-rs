@@ -4,6 +4,7 @@ Homebrew tap for [sniff-rs](https://github.com/amaye15/sniff-rs).
 
 ```bash
 brew tap amaye15/sniff-rs
+brew trust --formula amaye15/sniff-rs/sniff-rs   # Homebrew 7 and later
 brew install sniff-rs
 ```
 
